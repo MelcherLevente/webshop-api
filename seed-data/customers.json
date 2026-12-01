@@ -1,0 +1,59 @@
+
+[
+    {
+        "name": "Szabó Márton",
+        "email": "marton@example.com",
+        "phone": "+36301234567",
+        "city": "Budapest",
+        "address": "Kossuth utca 10."
+    },
+    {
+        "name": "Kiss Eszter",
+        "email": "eszter@example.com",
+        "phone": "+36302345678",
+        "city": "Szeged",
+        "address": "Petőfi utca 5."
+    },
+    {
+        "name": "Varga Balázs",
+        "email": "balazs@example.com",
+        "phone": "+36303456789",
+        "city": "Pécs",
+        "address": "Rákóczi út 12."
+    },
+    {
+        "name": "Molnár Réka",
+        "email": "reka@example.com",
+        "phone": "+36304567890",
+        "city": "Debrecen",
+        "address": "Piac utca 20."
+    },
+    {
+        "name": "Horváth Dániel",
+        "email": "daniel@example.com",
+        "phone": "+36305678901",
+        "city": "Győr",
+        "address": "Baross út 8."
+    },
+    {
+        "name": "Balogh Zsófia",
+        "email": "zsofia@example.com",
+        "phone": "+36306789012",
+        "city": "Eger",
+        "address": "Dobó tér 3."
+    },
+    {
+        "name": "Farkas Bence",
+        "email": "bence@example.com",
+        "phone": "+36307890123",
+        "city": "Miskolc",
+        "address": "Széchenyi utca 15."
+    },
+    {
+        "name": "Papp Lilla",
+        "email": "lilla@example.com",
+        "phone": "+36308901234",
+        "city": "Kecskemét",
+        "address": "Arany János utca 6."
+    }
+]

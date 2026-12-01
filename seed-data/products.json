@@ -1,0 +1,73 @@
+
+[
+    {
+        "name": "Laptop",
+        "price": 250000,
+        "stock": 10,
+        "category": "Elektronika",
+        "description": "Nagy teljesítményű laptop mindennapi használatra."
+    },
+    {
+        "name": "Egér",
+        "price": 5000,
+        "stock": 30,
+        "category": "Elektronika",
+        "description": "Vezeték nélküli számítógépes egér."
+    },
+    {
+        "name": "Billentyűzet",
+        "price": 12000,
+        "stock": 20,
+        "category": "Elektronika",
+        "description": "Mechanikus billentyűzet."
+    },
+    {
+        "name": "Monitor",
+        "price": 65000,
+        "stock": 8,
+        "category": "Elektronika",
+        "description": "24 colos Full HD monitor."
+    },
+    {
+        "name": "Póló",
+        "price": 6000,
+        "stock": 40,
+        "category": "Ruházat",
+        "description": "Kényelmes pamut póló."
+    },
+    {
+        "name": "Farmernadrág",
+        "price": 15000,
+        "stock": 15,
+        "category": "Ruházat",
+        "description": "Klasszikus kék farmernadrág."
+    },
+    {
+        "name": "Pulóver",
+        "price": 11000,
+        "stock": 18,
+        "category": "Ruházat",
+        "description": "Meleg, kényelmes pulóver."
+    },
+    {
+        "name": "Kávéfőző",
+        "price": 30000,
+        "stock": 12,
+        "category": "Háztartás",
+        "description": "Automata kávéfőző otthoni használatra."
+    },
+    {
+        "name": "Porszívó",
+        "price": 45000,
+        "stock": 7,
+        "category": "Háztartás",
+        "description": "Kompakt, nagy szívóerejű porszívó."
+    },
+    {
+        "name": "Hátizsák",
+        "price": 9000,
+        "stock": 25,
+        "category": "Kiegészítők",
+        "description": "Mindennapi használatra alkalmas hátizsák."
+    }
+]

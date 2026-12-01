@@ -1,0 +1,21 @@
+
+[
+    {
+        "name": "Kovács Péter",
+        "email": "peter@example.com",
+        "password": "peter123",
+        "role": "admin"
+    },
+    {
+        "name": "Nagy Anna",
+        "email": "anna@example.com",
+        "password": "anna123",
+        "role": "user"
+    },
+    {
+        "name": "Tóth Gábor",
+        "email": "gabor@example.com",
+        "password": "gabor123",
+        "role": "user"
+    }
+]
